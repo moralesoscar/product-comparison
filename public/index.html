@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supermarket Product Comparison</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Price per Unit</h1>
+            <p class="subtitle">Compare prices across products. Convert units automatically to find the true best deal.</p>
+        </header>
+
+        <div class="controls-bar">
+            <div class="category-selector">
+                <label for="global-category">Comparing by</label>
+                <select id="global-category">
+                    <option value="volume">Volume</option>
+                    <option value="mass">Mass</option>
+                    <option value="count">Units</option>
+                </select>
+            </div>
+            <button id="add-product">+ Add Product</button>
+        </div>
+
+        <div id="products-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
